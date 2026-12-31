@@ -6,7 +6,7 @@
 
 <!-- html -->
 <Navbar />
-<Card Name="angga" />
+<Card Name="angga" Age="18"/>
 <h1>Learning Svelte Fundamental</h1>
 
 <!-- style -->
