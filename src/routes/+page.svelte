@@ -20,6 +20,10 @@
 
 <p>nilai : {value}</p>
 <button on:click={tambahCounter}>counter +1</button>
-<button on:click={kurangCounter} disabled={value == 0}>counter -1</button>
+<button on:click={kurangCounter} disabled={value == 0}>counter -1</button><br>
+
+<!-- link -->
+<a data-sveltekit-preload-data="tap" href="/contact">Contact</a> <br>
+<a data-sveltekit-preload-data="tap" href="admin">Admin</a>
 
 <!-- style -->
